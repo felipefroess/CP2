@@ -14,9 +14,9 @@ import fotomonitorultrawide from '../Imagens/monitor-ultrawide.avif';
 
 export function Catalogo({ onAdicionar }) {
     const [searchParams] = useSearchParams();
-    const categoriaUrl = searchParams.get('categoria');
+    const categoriaUrl = searchParams.get('categoria'); // direcionamento para a categoria
 
-    const [busca, setBusca] = useState('');
+    const [busca, setBusca] = useState(''); // memória interna para a barra de busca
     const [categoriaAtiva, setCategoriaAtiva] = useState(categoriaUrl || 'Todos');
     const [produtoModal, setProdutoModal] = useState(null);
 

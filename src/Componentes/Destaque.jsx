@@ -7,8 +7,10 @@ import fototeclado from '../Imagens/teclado.avif';
 import fotomouse from '../Imagens/mouse.avif';
 import { Info, ShoppingCartSimpleIcon, X } from '@phosphor-icons/react';
 
+// exibe produtos em destaque e permite adicionar ao carrinho.
+
 export function Destaque({ onAdicionar }) {
-    const [produtoModal, setProdutoModal] = useState(null);
+    const [produtoModal, setProdutoModal] = useState(null); // memória interna
 
     const produtos = [
         {
